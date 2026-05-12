@@ -131,7 +131,7 @@ Também foram adicionadas validações básicas nos dados recebidos.
 ### 1. Clonar o repositório
 
 ```bash
-git clone =====================
+git clone https://github.com/OORibeiro/ATV_sqlinjection_otho_luiz
 ```
 
 ### 2. Acessar a pasta
@@ -142,11 +142,15 @@ cd slqinjection
 
 ### 3. Configurar o banco de dados
 
-* Criar o banco
-* Importar o script SQL
-* Ajustar usuário e senha de conexão
+1. Abrir o phpMyAdmin.
 
----
+2. Criar um banco de dados com o nome:
+
+sql
+CREATE DATABASE aula_sql_injection;
+
+3.
+Importar o arquivo .sql disponibilizado no projeto.
 
 ### 4. Executar o projeto
 
